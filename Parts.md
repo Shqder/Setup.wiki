@@ -18,7 +18,7 @@ Price: `$629`
 ### RAM ○
 Name: `Corsair RGB Vengence PRO 2x8GB`
 
-Link: http://www.google.com.au/shopping/product/4200820016854709516?lsf=seller:7513236,store:1285674568828276785,lsfqd:0&prds=oid:8580116790175226024&q=random+access+memory&hl=en&ei=4gYLYrvDPNnjz7sPpKu_4Aw
+Link: https://www.centrecom.com.au/corsair-vengeance-rgb-pro-16gb-2x-8gb-ddr4-3200mhz-memory-black
 
 Price: `$119`
 ***
