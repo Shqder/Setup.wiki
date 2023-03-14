@@ -2,63 +2,70 @@
 [< Back to home](https://github.com/Shqder/Setup/wiki)
 ***
 ### CPU ○
-Name: `Core i7 10700F`
+Name: `Ryzen 5 5600X`
 
-Link: https://www.scorptec.com.au/product/cpu/intel-socket-1200/83156-bx8070110700f
+Link: https://www.centrecom.com.au/amd-ryzen-5-5600x-460ghz-6-cores-12-threads-am4-desktop-processor
 
-Price: `$379`
+Price: `$279`
 ***
 ### GPU ○
-Name: `RTX 3050`
+Name: `GTX 1080`
 
-Link: http://www.google.com.au/shopping/product/14541569666022280746?lsf=seller:7513236,store:1285674568828276785,lsfqd:0&prds=oid:11943967433640384011&q=graphics+cards+and+video+adapters&hl=en&ei=mwYLYqTvMrvXz7sP7ISuyAM
+Link: https://www.amazon.com/dp/B01GAI6478/ref=dp_cr_wdg_tit_nw_mr
 
-Price: `$629`
+Price: `$399`
 ***
 ### RAM ○
-Name: `Corsair RGB Vengence PRO 2x8GB`
+Name: `Corsair RGB Vengence PRO 2x16GB`
 
-Link: https://www.centrecom.com.au/corsair-vengeance-rgb-pro-16gb-2x-8gb-ddr4-3200mhz-memory-black
+Link: https://www.centrecom.com.au/corsair-vengeance-rgb-pro-32gb-2x16gb-3200mhz-cl16-ddr4-gaming-memory
 
-Price: `$119`
+Price: `$149`
 ***
 ### CASE ○
-Name: ``
+Name: `Deepcool Matrexx`
 
-Link: 
+Link: https://www.centrecom.com.au/deepcool-matrexx-50-black-tg-window-e-atx-case
 
-Price: ``
+Price: `$99`
 ***
 ### PSU ○
-Name: ``
+Name: `Corsair CV650`
 
-Link: 
+Link: : https://www.scorptec.com.au/product/power-supplies/atx/88489-cp-9020236-au 
 
-Price: ``
+Price: `$95`
 ***
 ### STORAGE ○
-Name: ``
+Name: `Seagate barracuda 2tb 3.5 inch SATA`
 
-Link: 
+Link: https://www.scorptec.com.au/product/hard-drives-&-ssds/hdd-3.5-drives/75415-st2000dm008?utm_medium=google-free-shopping-listings&utm_source=RQmedia&srsltid=Ad5pg_GAt03pHaKUGWw9Aitn_yMf7i9hYyvvLN5IGMuc_0YKFk3RypL9zh8 
 
-Price: ``
+Price: `$75`
+***
+### STORAGE ○
+Name: `Samsung 970 EVO plus 500gb`
+
+Link:https://www.centrecom.com.au/samsung-970-evo-plus-500gb-nvme-pcie-ssd-mz-v7s500bw  
+
+Price: `$75`
 ***
 ### CPU COOLER ○
-Name: ``
+Name: `Stock AMD cooler`
 
-Link: 
+Link: Comes With CPU
 
-Price: ``
+Price: `$0`
 ***
 ### MOTHERBOARD ○
-Name: `B550 f - gaming AM4 atx motherboard`
+Name: `ASUS B550 Aorus Elite`
 
-Link: https://www.scorptec.com.au/product/motherboards/amd-socket-am4/83411-rog-strix-b550-f-gaming(wi-fi)?utm_medium=google-free-shopping-listings&utm_source=RQmedia
+Link: https://www.scorptec.com.au/product/motherboards/amd-socket-am4/86497-ga-b550-aorus-elite-v2 
 
 Price: `$269`
 ***
 ### Total
-Cost: `0`/`0`
+Cost: `1171`/`1440`
 
-Items: `0`/`0`
+Items: `6`/`9`
 ***
