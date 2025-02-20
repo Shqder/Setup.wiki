@@ -9,9 +9,9 @@ Link: https://www.centrecom.com.au/amd-ryzen-5-5600x-460ghz-6-cores-12-threads-a
 Price: `$279`
 ***
 ### GPU ○
-Name: `GTX 1080`
+Name: `RTX 4060`
 
-Link: https://www.amazon.com/dp/B01GAI6478/ref=dp_cr_wdg_tit_nw_mr
+Link: `https://www.nvidia.com/en-au/geforce/graphics-cards/40-series/rtx-4060-4060ti/
 
 Price: `$399`
 ***
